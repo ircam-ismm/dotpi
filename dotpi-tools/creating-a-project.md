@@ -33,6 +33,16 @@ Then, follow the wizard. It will allow you to configure systems (soundcard, WiFi
 
 ![create-project-options](../assets/creating-a-project/dotpi-tools-create-project-options.png)
 
+### Audio Device
+
+You can choose an audio device from a list of known ones, to select and configure it.
+
+- Select `default` to keep all the default devices (eg. headphones, HDMI).
+- Select `none` to keep only automatically configured devices (e.g. USB, raspiaudio mic+ v3).
+- Select a specific device to keep only this one, and to configure it.
+
+### SSH
+
 It is recommended to generate and install `SSH` keys for the new project.
 
 ![create-project-ssh-keys](../assets/creating-a-project/dotpi-tools-create-project-ssh-keys.png)
