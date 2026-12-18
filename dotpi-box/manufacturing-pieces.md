@@ -3,7 +3,7 @@ In this chapter, we will describe how to prepare and manufacture all the pieces 
 
 Feel free to run through the entire page before starting to make sure you have everything you need and to adapt the project depending on your specific constraints.
 
-If you haven't done it before, download the necessary files [here](../assets/dotpi-box/requirements/dotpi-box-files-V1.zip).
+If you haven't done it before, download the necessary files [here](../assets/dotpi-box/requirements/dotpi-box-files-V2.zip).
 
 ## 3D printing pieces
 
@@ -37,27 +37,33 @@ If you use Bambu Studio, you can also directly import the .3mf files containing 
 
 The folder also contains *box_V1.svg* and *box_V1.dxf* files.
 
-![laser-cutting-svg](../assets/dotpi-box/how-to-build-it/laser-cutting-svg.png)
+![laser-cutting-svg](../assets/dotpi-box/how-to-build-it/laser-cutting-svg-v2.png)
 
 The file has to be opened with a vector graphics editor (e.g. Inkscape), then sent to the laser cutting machine software and edited with the following parameters :
 
-- Red color : cutting (plywood 5mm)
-- Green color (optional logo) : wood engraving (less than 1mm)
-- Blue color : wood engraving (~1.5mm for screw heads, not more than 2mm)
+- Red : cutting (plywood 5mm)
+- Green (optional logo) : wood engraving (less than 1mm)
+- Blue : wood engraving (~1.5mm for closing screw heads, not more than 2mm)
+- Grey : wood engraving (~1mm for Raspberry Pi screw heads)
 
 ::: info
 As laser cutting parameters will depend on the machine and the wood you use, we strongly recommend you to do some tests before printing the entire parts. As an example, here is engraving parameters used with an Epilog FusionPro :
 
 - Blue engraving :
     - Resolution : 600
-    - Speed : 50%
+    - Speed : 100%
     - Power : 100%
     - Passes : 3
-- Red engraving :
+- Gray engraving :
     - Resolution : 600
     - Speed : 100%
     - Power : 100%
-    - Passes : 
+    - Passes : 2
+- Green engraving :
+    - Resolution : 600
+    - Speed : 100%
+    - Power : 100%
+    - Passes : 1
 :::
 
 ## Preparing pieces
