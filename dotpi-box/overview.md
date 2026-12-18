@@ -1,5 +1,7 @@
 # Overview and general principles
 
+![exploded-box](../assets/dotpi-box/overview/exploded-box.png)
+
 In order for you to know where you are going, we will have a little tour on the project and the main idea behind the production of this box.
 
 ![working-principle-schema](../assets/dotpi-box/overview/working-principle-schema.png)

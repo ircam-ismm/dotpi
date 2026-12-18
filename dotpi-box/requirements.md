@@ -2,7 +2,7 @@
 
 In this section we will go into detail about the required softwares, hardware and tools in order to build one speaker. Multiply each quantity by the number of speaker you want :no_mouth:.
 
-You can download all the necessary files via [this link](../assets/dotpi-box/requirements/dotpi-box-files-V1.zip)
+You can download all the necessary files via [this link](../public/requirements/dotpi-box-files-V2.zip)
 
 
 ## Softwares
