@@ -37,7 +37,7 @@ If you use Bambu Studio, you can also directly import the .3mf files containing 
 
 The folder also contains *box_V1.svg* and *box_V1.dxf* files.
 
-![laser-cutting-svg](../assets/dotpi-box/how-to-build-it/laser-cutting-svg-v2.png)
+![laser-cutting-svg](../assets/dotpi-box/how-to-build-it/laser-cutting-svg-V2.png)
 
 The file has to be opened with a vector graphics editor (e.g. Inkscape), then sent to the laser cutting machine software and edited with the following parameters :
 
